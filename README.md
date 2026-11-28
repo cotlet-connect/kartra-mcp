@@ -113,6 +113,82 @@ python3 kartra_agent.py tools     # list Cotlet.dev tools
 python3 kartra_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Kartra
+
+These are real jobs Kartra users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Kartra account.
+
+### Leads and customers
+
+#### Can ChatGPT or Claude give me a table of this week's leads in Kartra?
+
+Yes. Kartra can export selected contacts to CSV from the contacts list. With Cotlet, your agent reads the leads of the last 7 days in your signed-in Kartra account and gives you a table with email, tags and source to paste into a sheet. Nothing changes in Kartra.
+
+Ask your agent: "List the leads that joined Kartra in the last 7 days with email, tags and source, as a table I can paste into a sheet."
+
+As an API endpoint: Yes. Save the new-leads read as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to fill your sheet.
+
+#### How do I import my Facebook lead form leads into Kartra without Zapier?
+
+Yes. Kartra has no direct Facebook lead form connection, and Zapier needs API access and approval. With Cotlet, your agent reads your lead export, shows you the list, then adds each lead in Kartra with the tag you choose. Nothing is added until you say yes.
+
+Ask your agent: "Take the leads from my Facebook lead form export and add each one to Kartra with the tag webinar-fb. Show me the list first."
+
+#### Can ChatGPT or Claude show me a whole customer history in one answer in Kartra?
+
+Yes. With Cotlet, your agent opens the lead profiles of your buyers in Kartra and lists each customer's purchases, tags and last email opened in one table. It is a read only report, so nothing changes in Kartra.
+
+Ask your agent: "For Kartra leads that bought, list their purchases, tags and last email opened, so I can see the whole customer in one answer."
+
+### Sequences and emails
+
+#### Can ChatGPT or Claude show me how many leads are in each Kartra sequence?
+
+Yes. With Cotlet, your agent reads Marketing and Sequences in your signed-in Kartra account, counts the leads in each sequence and lists who has been in the welcome sequence longer than 14 days. Nothing changes in Kartra.
+
+Ask your agent: "Show how many leads are in each Kartra sequence and who has been in the welcome sequence longer than 14 days."
+
+As an API endpoint: Yes. Save the sequence counts as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude change my Kartra sequences or send emails?
+
+Yes. With Cotlet, your agent reads your sequences, lists and tags in Kartra and drafts the email text in your wording. Anything that goes to your leads or changes a live sequence waits for you. Nothing changes until you say yes.
+
+Ask your agent: "Read my Kartra welcome sequence and draft a shorter version of the third email. Do not change or send anything yet."
+
+### Sales and course access
+
+#### Can ChatGPT or Claude make a sales per product report in Kartra?
+
+Yes. With Cotlet, your agent reads Sales and Products in your signed-in Kartra account, lists sales per product for this month and last month with refunds, and names the product that dropped most. Nothing changes in Kartra.
+
+Ask your agent: "List Kartra sales per product for this month and last month, with refunds, and name the product that dropped most."
+
+As an API endpoint: Yes. Save the sales report as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude check the course access of my new buyers in Kartra?
+
+Yes. With Cotlet, your agent reads the buyers of your course product in Kartra for the last 14 days and checks each one in Memberships. It shows who has access and who has none. It is a read only check, so nothing changes in Kartra.
+
+Ask your agent: "For each buyer of the course product in Kartra in the last 14 days, show whether they have membership access and who has none."
+
+As an API endpoint: Yes. Save the access check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier.
+
+### Affiliates and leaving Kartra
+
+#### Can ChatGPT or Claude tell me which affiliate commissions are due in Kartra?
+
+Yes. Kartra's affiliate section offers payment methods such as PayPal, bank wire or check. With Cotlet, your agent reads your affiliates in Kartra, lists the commissions due this month per affiliate with the payment method and adds up the total you owe. Cotlet does not pay anyone.
+
+Ask your agent: "List Kartra affiliate commissions due this month per affiliate with the payment method, and the total I owe."
+
+As an API endpoint: Yes. Save the commissions read as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude make me an export checklist before I leave Kartra?
+
+Partly. Kartra's help centre describes exporting contacts to CSV and copying site elements between pages, and shows no full account export. With Cotlet, your agent lists your pages, products, sequences, memberships and lead count and marks what its screens let you export.
+
+Ask your agent: "List my Kartra pages, products, sequences, memberships and lead count, and tell me which I can export and which I have to rebuild."
+
 ## Questions from Kartra users
 
 **Does Kartra have an API?**
